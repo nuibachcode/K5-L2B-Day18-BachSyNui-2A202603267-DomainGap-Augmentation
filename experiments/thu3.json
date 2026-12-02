@@ -1,0 +1,18 @@
+{
+  "note": "Lặp ảnh thật 2 lần với 100 ảnh mô phỏng và bật augmentation đơn giản (lật ngang, chỉnh HSV, thu phóng) để tăng đa dạng góc nhìn và ánh sáng.",
+  "real": 2,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.4,
+    "scale": 0.3
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

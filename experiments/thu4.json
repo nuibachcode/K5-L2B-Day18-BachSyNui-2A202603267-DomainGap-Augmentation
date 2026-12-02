@@ -1,0 +1,22 @@
+{
+  "note": "Kết hợp augmentation nâng cao: đổi phong cách màu FDA từ ảnh thật sang ảnh synth, dán thêm vật thể nhỏ và bật mosaic/mixup lúc train để giảm domain gap.",
+  "real": 2,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5,
+    "mosaic": 0.8,
+    "mixup": 0.15
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "fda",
+    "paste_person": 2,
+    "paste_car": 1
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
